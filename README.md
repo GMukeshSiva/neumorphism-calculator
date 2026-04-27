@@ -22,14 +22,14 @@ A modern and clean calculator built using **HTML, CSS, and JavaScript**, featuri
 ---
 
 ## 📸 Preview
+<img width="1080" height="1080" alt="Calculatot-Preview" src="https://github.com/user-attachments/assets/d1b7f4b4-bed1-4fa6-a670-599f793c88b1" />
 
-(Add your screenshot here)
+
 
 ---
 
 ## 🌐 Live Demo
-
-(Add your GitHub Pages link here)
+https://gmukeshsiva.github.io/neumorphism-calculator/
 
 ---
 
